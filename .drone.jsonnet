@@ -1,6 +1,6 @@
 local name = 'youtube';
 local version = 'latest';
-local nginx = '1.24.0';
+local nginx = '1.30.7';
 local platform = '26.08.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-346';
