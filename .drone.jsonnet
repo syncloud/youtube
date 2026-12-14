@@ -1,7 +1,7 @@
 local name = 'youtube';
 local version = 'latest';
 local nginx = '1.30.7';
-local platform = '26.08.01';
+local platform = '26.12.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-346';
 local python = '3.12-slim-bookworm';
@@ -9,8 +9,8 @@ local golang = '1.25';
 local debian = 'bookworm-slim';
 local ytdlp = '2026.08.19';
 local ytdlp_ejs = '0.8.0';
-local distro_default = 'bookworm';
-local distros = ['bookworm', 'buster'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) =
   'syncloud/platform-' + distro + ':' + platform;

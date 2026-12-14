@@ -2,7 +2,7 @@ import { promises as dns } from 'node:dns'
 import * as fs from 'node:fs'
 
 export default async function () {
-  const fullDomain = process.env.PLAYWRIGHT_FULL_DOMAIN ?? 'bookworm.com'
+  const fullDomain = process.env.PLAYWRIGHT_FULL_DOMAIN ?? 'trixie.com'
   const appDomain = process.env.PLAYWRIGHT_APP_DOMAIN ?? `youtube.${fullDomain}`
   const deviceHost = process.env.PLAYWRIGHT_DEVICE_HOST ?? fullDomain
 
